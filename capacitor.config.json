@@ -1,0 +1,10 @@
+{
+  "appId": "com.island.lastsurvivor",
+  "appName": "ISLAND: LAST SURVIVOR",
+  "webDir": "dist",
+  "backgroundColor": "#0c2634",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0c2634"
+  }
+}
